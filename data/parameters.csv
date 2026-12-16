@@ -1,0 +1,10 @@
+parameter,value,unit,source
+mu_max,0.45646,1/h,Table 5 M0b
+Ks,45.7344,g/L,Table 5 M0b
+k11,2.2663,gS/gX,Table 5 M0b
+k12,0.35638,gS/(gX*h),Table 5 M0b
+alpha,0.20644,gP/gX,Table 5 M0b
+beta,0.00098285,gP/(gX*h),Table 5 M0b
+c1,1.1261,L/g,Table 5 M0b
+c2,25.0636,g/L,Table 5 M0b
+c3,5.4439,dimensionless,Table 5 M0b
